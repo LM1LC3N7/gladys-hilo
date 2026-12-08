@@ -8,13 +8,13 @@ Describe each change under `## [Unreleased]` as you make it. The Release
 workflow moves that section under the version it ships, and the section becomes
 the notes of the version's GitHub Release.
 
-### Changed
-
-- Trademark notice: Hilo and its logo belong to Hydro-Québec (no logo on the cover: written authorization required)
-
 ## [Unreleased]
 
 ## [0.1.2] - 2026-12-08
+
+### Changed
+
+- Trademark notice: Hilo and its logo belong to Hydro-Québec (no logo on the cover: written authorization required)
 
 ### Changed
 

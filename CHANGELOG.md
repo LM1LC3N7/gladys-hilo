@@ -14,6 +14,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [0.1.2] - 2026-12-08
+
 ### Changed
 
 - Declared for Canada only (`countries: ["CA"]`): the Gladys catalog of an
@@ -46,5 +48,6 @@ the notes of the version's GitHub Release.
 - Documentation in French and English, with how it fits with the
   Hydro-Québec integration.
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-hilo/compare/v0.1.1...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-hilo/compare/v0.1.2...HEAD
+[0.1.2]: https://github.com/LM1LC3N7/gladys-hilo/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/LM1LC3N7/gladys-hilo/releases/tag/v0.1.1

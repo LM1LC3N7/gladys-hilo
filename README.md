@@ -141,6 +141,5 @@ the multi-arch image to GHCR and publishes the GitHub Release. The
 
 ## License
 
-Apache-2.0. Hilo and Hydro-Québec are trademarks of their owners; this project
-is not affiliated with Hilo or Hydro-Québec. The parts ported from
+Apache-2.0. Hilo and its logo are trademarks of Hydro-Québec, licensed to Services Hilo inc. This integration is unofficial and is not affiliated with, endorsed or sponsored by Hilo or Hydro-Québec. The parts ported from
 python-hilo and dvd-dev/hilo keep their MIT notice (see the file headers).

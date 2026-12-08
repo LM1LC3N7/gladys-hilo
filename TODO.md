@@ -85,6 +85,8 @@ up to date at the end of every milestone.
 
 ## Decisions
 
+- 2026-12-08 — Logo: forbidden; https://www.hiloenergie.com/fr-ca/legal/conditions-dutilisation/ says the Hilo trademark is the property of Hydro-Québec, licensed to Hilo, and cannot be used in any way without Hydro-Québec's written authorization; no logo, notice kept (holder read in the same page and the footer: © Services Hilo inc.).
+
 - **Not a duplicate** (checked 2026-10-16):
   - Gladys core master `0027571e` (2026-10-16): `git grep -i hilo` in
     `server/` and `front/src` finds only the word "philosophy"; no Hilo

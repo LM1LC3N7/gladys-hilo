@@ -181,3 +181,5 @@ celle d'Hydro-Québec : c'est la même consommation, comptée deux fois.
   puis jusqu'à 5 minutes entre deux essais).
 - Les journaux de l'intégration donnent le détail ; `LOG_LEVEL=debug` en
   montre plus.
+
+Hilo et son logo sont des marques d'Hydro-Québec, concédées sous licence à Services Hilo inc. Cette intégration est non officielle, sans lien avec Hilo ni Hydro-Québec, et non approuvée par eux.

@@ -172,3 +172,5 @@ consumption, counted twice.
 - **"Hilo live link lost"**: the integration reconnects by itself (5 s, then
   up to 5 minutes between attempts).
 - The logs of the integration give the details; `LOG_LEVEL=debug` shows more.
+
+Hilo and its logo are trademarks of Hydro-Québec, licensed to Services Hilo inc. This integration is unofficial and is not affiliated with, endorsed or sponsored by Hilo or Hydro-Québec.

@@ -19,7 +19,7 @@
   },
   "dependencies": {
     "@gladysassistant/integration-sdk": "^0.16.1",
-    "@microsoft/signalr": "^10.0.11"
+    "@microsoft/signalr": "^11.0.0"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
